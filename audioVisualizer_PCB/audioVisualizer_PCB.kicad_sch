@@ -4559,26 +4559,6 @@
 		)
 		(uuid "1c24729f-f16d-4519-b969-3c6a16739385")
 	)
-	(text_box "Test points\n"
-		(exclude_from_sim no)
-		(at 148.59 102.87 90)
-		(size -20.32 86.36)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "ce34535a-7133-476a-8b8d-3eb74922535e")
-	)
 	(junction
 		(at 165.1 55.88)
 		(diameter 0)
@@ -4852,8 +4832,24 @@
 		(uuid "051bd0c9-260b-4caf-9dde-645ccb6f77c6")
 	)
 	(no_connect
+		(at 254 44.45)
+		(uuid "0cb6da35-ba06-4235-bf54-da99aaa2c8c6")
+	)
+	(no_connect
+		(at 254 39.37)
+		(uuid "3b51cccd-2e0e-4d85-85a7-58b3559e72d2")
+	)
+	(no_connect
+		(at 209.55 71.12)
+		(uuid "438b4938-fc2c-4b36-beab-b4550a2cf2dd")
+	)
+	(no_connect
 		(at 254 27.94)
 		(uuid "549cc331-0a45-4e9a-b810-fe6661d1a2cf")
+	)
+	(no_connect
+		(at 209.55 68.58)
+		(uuid "6cea0da8-0850-4fa4-86a4-8eeea9ea10c7")
 	)
 	(no_connect
 		(at 173.99 58.42)
@@ -5799,30 +5795,6 @@
 			)
 		)
 	)
-	(global_label "USB_D+"
-		(shape input)
-		(at 209.55 71.12 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "29618f3f-47d0-4f8e-846f-41f72888be19")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.1552 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "MIC_WS"
 		(shape input)
 		(at 209.55 78.74 0)
@@ -5943,30 +5915,6 @@
 			)
 		)
 	)
-	(global_label "USB_D+"
-		(shape input)
-		(at 254 38.1 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "90ed2955-e57e-455f-a67d-390188d9e3ba")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.3948 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "SWCLK"
 		(shape input)
 		(at 233.68 76.2 0)
@@ -5988,54 +5936,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "USB_D-"
-		(shape input)
-		(at 209.55 68.58 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a9fc65d6-0283-40ff-8f7e-5901c4762f7f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.1552 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "USB_D-"
-		(shape input)
-		(at 254 43.18 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bbbf559d-75d4-4675-bfed-4ad940b8b2f2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.3948 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
