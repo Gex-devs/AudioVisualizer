@@ -698,7 +698,7 @@
         "uuid": "8779f4c0-fa76-4e9c-9285-12099bba0fb4"
       }
     ],
-    "used_designators": "#PWR10,#PWR12,#PWR17,#PWR38,#PWR40,#PWR42-45,#PWR47-49,3V4,5V2-3,C21,C23-25,GND2,R9-11,SWCLK1,SWDIO1,U4-10",
+    "used_designators": "#PWR10,#PWR38,#PWR43,#PWR50",
     "variants": []
   },
   "sheets": [
