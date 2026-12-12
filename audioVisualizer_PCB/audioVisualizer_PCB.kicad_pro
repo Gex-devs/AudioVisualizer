@@ -78,19 +78,19 @@
       ],
       "drc_exclusions": [
         [
-          "hole_clearance|44575000|65590000|633a1228-bbb8-4204-b5b9-61cdaedec3cd|42dcfacf-c28b-4d2c-9966-d917e8db3a78",
+          "hole_clearance|44395300|66240000|3ab1d64a-b5cd-45be-89d2-432a495059c8|42dcfacf-c28b-4d2c-9966-d917e8db3a78",
           ""
         ],
         [
-          "hole_clearance|44575000|65590000|d99e0e91-c2d5-49e5-8cab-d3f47bd056ea|42dcfacf-c28b-4d2c-9966-d917e8db3a78",
+          "hole_clearance|44395300|66240000|7e5c89c3-6e47-46b5-81fa-e7925783683c|42dcfacf-c28b-4d2c-9966-d917e8db3a78",
           ""
         ],
         [
-          "hole_clearance|44575000|71690000|522d7dae-988f-4bd6-81cf-6861487a908f|98dd2f91-be8d-46e6-b6eb-697a35c055fd",
+          "hole_clearance|44420000|71035000|db2c9ea6-46e7-4dc9-8abe-4efb7b54ffd7|98dd2f91-be8d-46e6-b6eb-697a35c055fd",
           ""
         ],
         [
-          "hole_clearance|44575000|71690000|6dc38b97-9f4d-46ac-b918-de4372f5d79b|98dd2f91-be8d-46e6-b6eb-697a35c055fd",
+          "hole_clearance|44425000|71040000|a38ea931-faee-4ca5-a6a8-829dbcc5c9d5|98dd2f91-be8d-46e6-b6eb-697a35c055fd",
           ""
         ]
       ],
@@ -195,7 +195,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -207,7 +206,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -219,7 +217,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -557,8 +554,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -709,7 +706,7 @@
         "uuid": "8779f4c0-fa76-4e9c-9285-12099bba0fb4"
       }
     ],
-    "used_designators": "#PWR6,#PWR10,#PWR38,#PWR43,#PWR46,#PWR50-57,C22,C26-29,F1,R12,U11-13",
+    "used_designators": "NRST1,SWCLK2",
     "variants": []
   },
   "sheets": [
